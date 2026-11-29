@@ -149,38 +149,38 @@
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0;0 4;0 0" dur="10s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
 <g font-family="ui-monospace,'SF Mono','DejaVu Sans Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="9.6" font-weight="500" text-anchor="middle" fill="url(#asciiGrad)" filter="url(#glowText)">
-<g clip-path="url(#al0)"><text x="223.2 239.8 256.2" y="97.0">...</text></g>
-<g clip-path="url(#al1)"><text x="190.2 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2" y="108.0">..:-==+##+:=+=--</text></g>
-<g clip-path="url(#al2)"><text x="173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8" y="119.0">..=*###%@#%%#**%@@@%%#=:.</text></g>
-<g clip-path="url(#al3)"><text x="157.2 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8" y="130.0">.-**%%@@@%#*%%%@@@@@@@@@@@#+.</text></g>
-<g clip-path="url(#al4)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8" y="141.0">.=#%@%%@@@@@@@@@@@@@@@@@@@@@@@#=.</text></g>
-<g clip-path="url(#al5)"><text x="140.8 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8" y="152.0">.*@@@@%@@@%##%%%%%@@@%%%@@%##%@@%*-.</text></g>
-<g clip-path="url(#al6)"><text x="135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2" y="163.0">.:*@@@@@@@#=---==+****+=+==-...:=%@@*=.</text></g>
-<g clip-path="url(#al7)"><text x="135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8" y="174.0">.%@@@@@@#=:::--======--==-::.:...:+%@*-.</text></g>
-<g clip-path="url(#al8)"><text x="129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8" y="185.0">.:#@%%@@#=:::-----:..::::::::::-:::.-%@+.</text></g>
-<g clip-path="url(#al9)"><text x="124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2" y="196.0">:=+=%%%%#+-.......................::::+@*:.</text></g>
-<g clip-path="url(#al10)"><text x="118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2" y="207.0">.:=+=-*#%#:...:-==+++++*+==-===-:......-%+..</text></g>
-<g clip-path="url(#al11)"><text x="118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2" y="218.0">.-==-.*%#=...:*####*+****+==+**+++**+=..+.</text></g>
-<g clip-path="url(#al12)"><text x="129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2" y="229.0">..-==*#-..:+%%@@@@@@%#+++=-=+***###+-.:.</text></g>
-<g clip-path="url(#al13)"><text x="129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2" y="240.0">..+-=:#:..-##@@@%%@@@@**+=-%@@@@@#@%#*=.</text></g>
-<g clip-path="url(#al14)"><text x="135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2" y="251.0">.-+*=+....@@%@@@@@@@%+-..=%@@@@%%###**.</text></g>
-<g clip-path="url(#al15)"><text x="135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8" y="262.0">.-==-*....=%%@@@@@@%*=:..:*@@@@%%%#%+-</text></g>
-<g clip-path="url(#al16)"><text x="140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8" y="273.0">:+++*:..:--=++++#*=:-=-..:+#@@@%%#+:-</text></g>
-<g clip-path="url(#al17)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8" y="284.0">-==*+::-=+==::+*#*##*-:-:.:*+==-:.:=</text></g>
-<g clip-path="url(#al18)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8" y="295.0">..+*++++++=+%%###%%####*==**+-:::-.</text></g>
-<g clip-path="url(#al19)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2" y="306.0">..+**###***##%%####**+=::+@#+-::-:</text></g>
-<g clip-path="url(#al20)"><text x="157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8" y="317.0">.=**#####**##*****+*+:.-+##=--==</text></g>
-<g clip-path="url(#al21)"><text x="157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8" y="328.0">.:########%%##***###*+-:-*+-+**.</text></g>
-<g clip-path="url(#al22)"><text x="162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2" y="339.0">.+###%%%%%%%%####***+=-#%*=**.</text></g>
-<g clip-path="url(#al23)"><text x="157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2" y="350.0">..:+#########%%%%#%%#**##***=</text></g>
-<g clip-path="url(#al24)"><text x="168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8" y="361.0">.:+**#####*######****+**=.</text></g>
-<g clip-path="url(#al25)"><text x="173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8" y="372.0">.-=++++************++-.</text></g>
-<g clip-path="url(#al26)"><text x="173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2" y="383.0">.:-===----===++++=-:..:.</text></g>
-<g clip-path="url(#al27)"><text x="173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8" y="394.0">.:-----::::::::.......:-:</text></g>
-<g clip-path="url(#al28)"><text x="157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8" y="405.0">....:-:::::..........:.::.</text></g>
-<g clip-path="url(#al29)"><text x="157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 283.8 294.8 300.2 316.8 322.2 327.8 333.2 338.8" y="416.0">.:::::::::......::.:....</text></g>
-<g clip-path="url(#al30)"><text x="107.8 113.2 118.8 124.2 129.8 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 278.2 283.8 294.8 300.2 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8" y="427.0">........::...............:.......</text></g>
-<g clip-path="url(#al31)"><text x="96.8 102.2 107.8 113.2 118.8 124.2 129.8 184.8 190.2 195.8 201.2 206.8 212.2 217.8 250.8 267.2 272.8 278.2 327.8 344.2 360.8 366.2 371.8" y="438.0">.......................</text></g>
+<g clip-path="url(#al0)"><text x="201.2 206.8" y="97.0">==</text></g>
+<g clip-path="url(#al1)"><text x="173.8 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8" y="108.0">==@@@@@#@%#*+=</text></g>
+<g clip-path="url(#al2)"><text x="140.8 146.2 151.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8" y="119.0">=+-#@@@@@@@@@@@@@@@@=</text></g>
+<g clip-path="url(#al3)"><text x="135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8" y="130.0">+*+%@@@@@@@@@@@@@@@@@@@@#=</text></g>
+<g clip-path="url(#al4)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2" y="141.0">@@@@@@@@@@@@@@@@@@@@@*##</text></g>
+<g clip-path="url(#al5)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2" y="152.0">#@@@@@@@@@@@@@@@@@@@@@@%+</text></g>
+<g clip-path="url(#al6)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8" y="163.0">@@@@@%**+++*##@@@@@%@@@*</text></g>
+<g clip-path="url(#al7)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8" y="174.0">@@@@#*+=======----==+@@*</text></g>
+<g clip-path="url(#al8)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8" y="185.0">+@@%+++**##*#*++#%%%##</text></g>
+<g clip-path="url(#al9)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2" y="196.0">@@*+#@@@@@@@%%@@@%@@%=</text></g>
+<g clip-path="url(#al10)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2" y="207.0">@%=#@@@@@@@@@%*@@@@@@@%</text></g>
+<g clip-path="url(#al11)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2" y="218.0">#@%-#%@%%%#*@.-#@%##***</text></g>
+<g clip-path="url(#al12)"><text x="146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2" y="229.0">=%@@..:*##%*.....=##=-#</text></g>
+<g clip-path="url(#al13)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2" y="240.0">=#@@..............:...</text></g>
+<g clip-path="url(#al14)"><text x="162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8" y="251.0">#@...:---:--:-.....-=---=-:</text></g>
+<g clip-path="url(#al15)"><text x="168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2" y="262.0">#..:::::---::----==-++:..:==-</text></g>
+<g clip-path="url(#al16)"><text x="151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8" y="273.0">=*#*#:::--------::-%@*=-*%@%*:.:=+-</text></g>
+<g clip-path="url(#al17)"><text x="135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2" y="284.0">**%@@@@@@#=...:::..-%@-:.:...-.......+#+++=</text></g>
+<g clip-path="url(#al18)"><text x="129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8" y="295.0">*@@@@%@%.@@@@@%##%@@@@=.+****++***=:...+@@@@+</text></g>
+<g clip-path="url(#al19)"><text x="129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2" y="306.0">*@@@@@#..@@@@@@@@@@@@+#*=-:::=-+%%#+=-...%+:*=</text></g>
+<g clip-path="url(#al20)"><text x="113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8" y="317.0">+*#@@@@@@-..*@@@@%%@@@#-+=+#*#+*++=--:---:...-@#+=</text></g>
+<g clip-path="url(#al21)"><text x="96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="328.0">*@@%%%@@@@@@##+-..-#@@+:-==+*#*-*#%@####+=-:::...#@.*.</text></g>
+<g clip-path="url(#al22)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="339.0">+###%%%@@@@@@@:..#:...-=-==-..-**#%#***+**++==--:..@@.@.</text></g>
+<g clip-path="url(#al23)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="350.0">#%%##%%@@@@@@@....-**++-......#*===--====+=---=*%@@#.%#.</text></g>
+<g clip-path="url(#al24)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="361.0">%%##%%%%%%%%%*...............+%.::::-----:+%%%%%%#.=%:.#</text></g>
+<g clip-path="url(#al25)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="372.0">*#*#%#%%%%%#%+..............=%#.=::::::::.=%#+--:*#..=%*</text></g>
+<g clip-path="url(#al26)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="383.0">***##*--#####*......:.......##+.#+#=:::::.-#####:.:###*#</text></g>
+<g clip-path="url(#al27)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="394.0">***#*..:#####+...:.........###+.#.:.......-#############</text></g>
+<g clip-path="url(#al28)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="405.0">**=#:.:.#####:..:.........:#*##*=++*#++=*####*#***+*###*</text></g>
+<g clip-path="url(#al29)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="416.0">-:.=-:--*****.............**+**++****++*******+****+====</text></g>
+<g clip-path="url(#al30)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="427.0">=:.=*+=*=****............-**++=*++*++==++************+==</text></g>
+<g clip-path="url(#al31)"><text x="85.8 91.2 96.8 102.2 107.8 113.2 118.8 124.2 129.8 135.2 140.8 146.2 151.8 157.2 162.8 168.2 173.8 179.2 184.8 190.2 195.8 201.2 206.8 212.2 217.8 223.2 228.8 234.2 239.8 245.2 250.8 256.2 261.8 267.2 272.8 278.2 283.8 289.2 294.8 300.2 305.8 311.2 316.8 322.2 327.8 333.2 338.8 344.2 349.8 355.2 360.8 366.2 371.8 377.2 382.8 388.2" y="438.0">=:.++:-+:++++:...........++=+++=-+==+=+=++++++++++++++++</text></g>
 </g></g>
 <g clip-path="url(#clipL)" opacity=".16"><rect x="28" y="-100" width="418" height="86" fill="url(#scan)"><animateTransform attributeName="transform" type="translate" values="0 60;0 700" dur="5.4s" repeatCount="indefinite"/></rect></g>
 <rect x="72" y="474" width="330" height="1.2" fill="url(#hair)"/>
@@ -221,7 +221,7 @@
 <g opacity="0" transform="translate(-16,0)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="2.06s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-16 0;0 0" dur=".6s" begin="2.06s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
 <g transform="translate(497,344)" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 1.4 3.2 9.2H7.6L7 14.6l5.8-7.8H8.4L9 1.4z"/></g>
 <text x="527" y="356" font-family="ui-monospace,'SF Mono','DejaVu Sans Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="1.4" fill="#475569">FOCUS</text>
-<text x="640" y="356" font-size="15.5" fill="#0F172A">Flutter · Embedded Systems · CISCO</text>
+<text x="640" y="356" font-size="15.5" fill="#0F172A">Quartus 8.1 · Bison · Flex · Raspberry Pi</text>
 </g>
 <g opacity="0" transform="translate(-16,0)"><animate attributeName="opacity" values="0;1" dur=".6s" begin="2.34s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="-16 0;0 0" dur=".6s" begin="2.34s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/>
 <g transform="translate(497,382)" fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1.4" y="3.2" width="13.2" height="9.6" rx="2"/><path d="m1.8 4.6 6.2 4.3 6.2-4.3"/></g>
@@ -230,45 +230,60 @@
 </g>
 <text x="496" y="438" font-family="ui-monospace,'SF Mono','DejaVu Sans Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="2.6" fill="#475569">SKILLS</text>
 <rect x="556" y="433.5" width="572" height="1" fill="url(#hair)" opacity=".6"/>
-<g class="pill" style="transform-origin:538px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.60s" fill="freeze"/>
-<rect x="496.0" y="450" width="84.4" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="496.0" y="450" width="84.4" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="3.40s" repeatCount="indefinite"/></rect>
-<text x="538.2" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Python</text>
+<g class="pill" style="transform-origin:517px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.60s" fill="freeze"/>
+<rect x="496.0" y="450" width="42.4" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="496.0" y="450" width="42.4" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="3.40s" repeatCount="indefinite"/></rect>
+<text x="517.2" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">C</text>
 </g>
-<g class="pill" style="transform-origin:635px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.73s" fill="freeze"/>
-<rect x="592.4" y="450" width="84.4" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="592.4" y="450" width="84.4" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="3.61s" repeatCount="indefinite"/></rect>
-<text x="634.6" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Kotlin</text>
+<g class="pill" style="transform-origin:580px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.73s" fill="freeze"/>
+<rect x="550.4" y="450" width="59.2" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="550.4" y="450" width="59.2" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="3.61s" repeatCount="indefinite"/></rect>
+<text x="580.0" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">C++</text>
 </g>
-<g class="pill" style="transform-origin:723px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.86s" fill="freeze"/>
-<rect x="688.8" y="450" width="67.6" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="688.8" y="450" width="67.6" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="3.82s" repeatCount="indefinite"/></rect>
-<text x="722.6" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Dart</text>
+<g class="pill" style="transform-origin:655px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.86s" fill="freeze"/>
+<rect x="621.6" y="450" width="67.6" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="621.6" y="450" width="67.6" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="3.82s" repeatCount="indefinite"/></rect>
+<text x="655.4" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Java</text>
 </g>
-<g class="pill" style="transform-origin:802px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.99s" fill="freeze"/>
-<rect x="768.4" y="450" width="67.6" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="768.4" y="450" width="67.6" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.03s" repeatCount="indefinite"/></rect>
-<text x="802.2" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">HTML</text>
+<g class="pill" style="transform-origin:743px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="2.99s" fill="freeze"/>
+<rect x="701.2" y="450" width="84.4" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="701.2" y="450" width="84.4" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.03s" repeatCount="indefinite"/></rect>
+<text x="743.4" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Python</text>
 </g>
-<g class="pill" style="transform-origin:526px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.12s" fill="freeze"/>
-<rect x="496.0" y="492" width="59.2" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="496.0" y="492" width="59.2" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.24s" repeatCount="indefinite"/></rect>
-<text x="525.6" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">CSS</text>
+<g class="pill" style="transform-origin:840px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.12s" fill="freeze"/>
+<rect x="797.6" y="450" width="84.4" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="797.6" y="450" width="84.4" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.24s" repeatCount="indefinite"/></rect>
+<text x="839.8" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Kotlin</text>
 </g>
-<g class="pill" style="transform-origin:626px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.25s" fill="freeze"/>
-<rect x="567.2" y="492" width="118.0" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="567.2" y="492" width="118.0" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.45s" repeatCount="indefinite"/></rect>
-<text x="626.2" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">JavaScript</text>
+<g class="pill" style="transform-origin:928px 467px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.25s" fill="freeze"/>
+<rect x="894.0" y="450" width="67.6" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="894.0" y="450" width="67.6" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.45s" repeatCount="indefinite"/></rect>
+<text x="927.8" y="472" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Dart</text>
 </g>
-<g class="pill" style="transform-origin:727px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.38s" fill="freeze"/>
-<rect x="697.2" y="492" width="59.2" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="697.2" y="492" width="59.2" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.66s" repeatCount="indefinite"/></rect>
-<text x="726.8" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Git</text>
+<g class="pill" style="transform-origin:530px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.38s" fill="freeze"/>
+<rect x="496.0" y="492" width="67.6" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="496.0" y="492" width="67.6" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.66s" repeatCount="indefinite"/></rect>
+<text x="529.8" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">HTML</text>
 </g>
-<g class="pill" style="transform-origin:806px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.51s" fill="freeze"/>
-<rect x="768.4" y="492" width="76.0" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
-<rect x="768.4" y="492" width="76.0" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.87s" repeatCount="indefinite"/></rect>
-<text x="806.4" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">MySQL</text>
+<g class="pill" style="transform-origin:605px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.51s" fill="freeze"/>
+<rect x="575.6" y="492" width="59.2" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="575.6" y="492" width="59.2" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="4.87s" repeatCount="indefinite"/></rect>
+<text x="605.2" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">CSS</text>
+</g>
+<g class="pill" style="transform-origin:706px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.64s" fill="freeze"/>
+<rect x="646.8" y="492" width="118.0" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="646.8" y="492" width="118.0" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="5.08s" repeatCount="indefinite"/></rect>
+<text x="705.8" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">JavaScript</text>
+</g>
+<g class="pill" style="transform-origin:806px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.77s" fill="freeze"/>
+<rect x="776.8" y="492" width="59.2" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="776.8" y="492" width="59.2" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="5.29s" repeatCount="indefinite"/></rect>
+<text x="806.4" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">Git</text>
+</g>
+<g class="pill" style="transform-origin:886px 509px" opacity="0"><animate attributeName="opacity" values="0;1" dur=".5s" begin="3.90s" fill="freeze"/>
+<rect x="848.0" y="492" width="76.0" height="34" rx="17" fill="url(#accent)" opacity=".09"/>
+<rect x="848.0" y="492" width="76.0" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.2"><animate attributeName="stroke-opacity" values=".34;0.69;.34" dur="5.50s" repeatCount="indefinite"/></rect>
+<text x="886.0" y="514" text-anchor="middle" font-size="14.5" font-weight="500" fill="#0F172A">MySQL</text>
 </g>
 <rect x="496" y="536" width="632" height="1" fill="url(#hair)" opacity=".5"/>
 <a xlink:href="https://github.com/AMs-Utopia" target="_blank"><g class="chip" style="transform-origin:585px 563px"><rect x="496" y="546" width="178" height="34" rx="17" fill="url(#accent)" opacity=".09"/><rect x="496" y="546" width="178" height="34" rx="17" fill="none" stroke="url(#accent)" stroke-opacity="0.44" stroke-width="1.2"/><g transform="translate(516,555)" fill="#0F172A"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.42 7.42 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></g><text x="542" y="568" font-size="14" font-weight="500" fill="#0F172A">AMs-Utopia</text></g></a>
